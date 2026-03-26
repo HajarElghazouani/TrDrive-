@@ -1,0 +1,206 @@
+
+        /* Styles de base */
+        * {
+            box-sizing: border-box;
+        }
+        
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #fff;
+      color: #6b7280;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      box-shadow: 0 2px 6px rgb(0 0 0 / 0.05);
+      z-index: 1000;
+    }
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.75rem;
+      color: #111827;
+      user-select: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+    .nav-links a {
+      font-weight: 600;
+      color: #6b7280;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 0.75rem;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a:focus,
+    .nav-links a.active {
+      background-color: #2563eb;
+      color: #fff;
+      outline: none;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 1200px;
+      margin: 3rem auto 4rem;
+      padding: 0 2rem;
+      width: 100%;
+    }
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 0.25rem;
+    }
+    p.subtitle {
+      font-size: 1.125rem;
+      color: #4b5563;
+      margin-bottom: 3rem;
+    }
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f4f6; /* Couleur de fond douce */
+            color: #374151; /* Couleur du texte */
+            line-height: 1.6;
+            font-size: 18px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem 4rem;
+        }
+        /* Alertes de message */
+        .alert {
+            border-radius: 0.75rem;
+            padding: 1rem 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            font-size: 1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .alert.success {
+            background-color: #d1fae5;
+            color: #065f46;
+            border: 1px solid #10b981;
+        }
+        .alert.error {
+            background-color: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #f87171;
+        }
+        /* Grille des cartes de voiture */
+        .cars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .car-card {
+            background: #ffffff; /* Couleur de fond blanche */
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+            cursor: pointer;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            user-select: none;
+        }
+        .car-card:hover,
+        .car-card:focus {
+            box-shadow: 0 6px 15px rgb(37 99 235 / 0.4);
+            transform: translateY(-4px);
+            outline: none;
+        }
+        .car-card h4 {
+            margin: 0 0 0.5rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+        .car-card p {
+            margin: 0;
+            color: #4b5563;
+            font-weight: 600;
+        }
+        /* Formulaire de réservation */
+        #reservation-section {
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            background: #ffffff; /* Couleur de fond blanche */
+            border-radius: 0.75rem;
+            padding: 2rem;
+            box-shadow: 0 1px 6px rgb(0 0 0 / 0.1);
+        }
+        form > div.form-group {
+            margin-bottom: 1.5rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: #111827;
+        }
+        input[type="text"],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"] {
+            width: 100%;
+            padding: 0.6rem 0.75rem;
+            border-radius: 0.5rem;
+            border: 1px solid #cbd5e1;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #1e293b;
+            transition: border-color 0.3s ease;
+        }
+        input[type="text"]:focus,
+        input[type="date"]:focus,
+        input[type="time"]:focus,
+        input[type="number"]:focus {
+            border-color: #2563eb;
+            outline: none;
+        }
+        button[type="submit"] {
+            background-color: #2563eb; /* Couleur de fond du bouton */
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            font-weight: 700;
+            font-size: 1.125rem;
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            width: 100%; /* Rendre le bouton pleine largeur */
+        }
+        button[type="submit"]:hover,
+        button[type="submit"]:focus {
+            background-color: #1d4ed8; /* Couleur de fond du bouton au survol */
+            outline: none;
+        }
+        /* Pied de page */
+        footer {
+            text-align: center;
+            padding: 1.5rem 1rem;
+            font-size: 0.9rem;
+            color: #9ca3af;
+            background: #f3f4f6; /* Couleur de fond du pied de page */
+            margin-top: 4rem;
+        }
+

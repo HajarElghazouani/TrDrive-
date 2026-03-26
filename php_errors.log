@@ -1,0 +1,20 @@
+[06-Jun-2025 13:26:47 Europe/Berlin] Access denied to user.php. User ID: 23, Type: user. Redirecting to login.php.
+[06-Jun-2025 13:27:00 Europe/Berlin] Access denied to user.php. User ID: 23, Type: user. Redirecting to login.php.
+[12-Jun-2025 21:36:50 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête de sélection des véhicules : Unknown column 'v.ID' in 'field list'
+[12-Jun-2025 21:37:50 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête de sélection des véhicules : Unknown column 'v.ID' in 'field list'
+[12-Jun-2025 21:38:22 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête de sélection des véhicules : Unknown column 'v.ID' in 'field list'
+[12-Jun-2025 21:45:05 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête : Unknown column 'v.ID' in 'field list'
+[12-Jun-2025 21:45:07 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête : Unknown column 'v.ID' in 'field list'
+[12-Jun-2025 22:27:42 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:28:08 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:30:27 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:30:39 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:41:48 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:41:50 Europe/Berlin] PHP Warning:  Undefined array key "user_role" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:44:49 Europe/Berlin] PHP Warning:  Undefined array key "usertype" in C:\xampp\htdocs\TrDrive\dashboard_chauffeur.php on line 13
+[12-Jun-2025 22:47:31 Europe/Berlin] Error preparing pending bookings query: Unknown column 'v.ID' in 'on clause'
+[12-Jun-2025 22:47:31 Europe/Berlin] Error preparing current booking query: Unknown column 'v.ID' in 'on clause'
+[12-Jun-2025 22:47:31 Europe/Berlin] Error preparing completed bookings query: Unknown column 'v.ID' in 'on clause'
+[12-Jun-2025 23:57:37 Europe/Berlin] Erreur de base de données (récupération des véhicules) : Erreur de préparation de la requête : You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '// Ajout de la colonne photo
+            c.user_id AS chauffeur_user_id,
+  ...' at line 7

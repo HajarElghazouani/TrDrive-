@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+HU:wght@100..400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: "Playwrite HU", cursive;
+}
+
+/* body */
+body{
+    background: linear-gradient(to right, #f5f5dc, #B4A7D6);
+
+
+}
+/* CONTAINER */
+.container {
+      
+}
+/* form inscription  */
+.msg{
+    color: red;
+    font-size: 18px;
+
+}
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     min-height: 100vh;
+     /* background-color: #e2d7f7; */
+       max-width: min-content;
+  
+
+}
+
+.form form{
+    background-color: #f6f8fa;
+    text-align: center;
+    box-shadow: 0px 6px 20px  darkgray;
+    border-radius: 10px 0 0 10px;
+    padding: 2rem;
+    width: 28rem;
+   
+}
+.form form h2 {
+    margin-bottom: 1.5rem;
+}
+.form form input {
+    margin-top: 4px;
+    padding: 10px 15px;
+    font-size: 15px;
+}
+.form form button {
+    width: 100%;
+    margin-top: 10px;
+    background: linear-gradient(to right,  #B4A7D6,#f5f5dc);
+
+    color: #fff;
+    font-size: 10px;
+}
+.form form p {
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+
+
+/* Form Connexion */
+.form1 form{
+    display: table-row-group;
+    background-color: #f6f8fa;
+    text-align: center;
+    box-shadow: 0px 6px 20px  darkgray;
+    border-radius: 10px 0 0 10px;
+    padding: 2rem;
+    width: 28rem;
+   height: 300px;
+   
+}
+.form1 form col {
+    display: flex;
+    padding-top: 35PX;
+    padding-right: 49PX;
+
+}
+.form1 form h2 {
+    margin-bottom: 1.5rem;
+}
+.form1 form input {
+    margin-top: 4px;
+    padding: 10px 15px;
+    font-size: 15px;
+}
+.form1 form button {
+    width: 100%;
+    margin-top: 10px;
+    background: linear-gradient(to right,  #B4A7D6,#f5f5dc);
+
+    color: #fff;
+    font-size: 10px;
+}
+.form1 form p {
+    font-size: 15px;
+    margin-top: 8px;
+}
+/* navbar  */
+.navbar{
+    display: flex;
+    justify-content: center;
+    height: 90px;
+ 
+    width: 100%;
+}
+.logo {
+    width: 120px;
+    height: 91px;
+    left: 200px;
+   margin-right: 500PX;
+    
+}
+ul li {
+display: flex;
+flex-wrap: wrap;
+padding-right: 60px;
+padding-top: 10px;
+color: #fff;
+font-size: 20px;
+
+}
+ul{
+    list-style: none;
+    display: ruby-text;
+    /* padding-top: 10px; */
+    width: 100%;
+    padding-top: 30PX;
+}
+.navbar h2 {
+    color:  #B4A7D6;
+    font-weight: bold;
+        padding-left: 20PX;
+    margin: 0 181PX 0 0;
+}
+.navbar .container{
+    display: contents;
+
+}
+a {
+    text-decoration: none;
+    
+   
+       color: #f5f5dc;
+       padding: 2px;
+       font-weight: bold;
+}
+a:hover{
+    background-color:#fff ;
+    color: black;
+
+}
+
+.col img {
+       height: 520px;
+    width: 28rem;
+    border-radius: 0 10px 10px 0;
+}
+.insc{
+    color: #B4A7D6;
+}
+.connexion  {
+    height: 100%;
+}
+.inscription{
+    height: 520PX;
+}
